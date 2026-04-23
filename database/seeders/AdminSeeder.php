@@ -12,8 +12,8 @@ class AdminSeeder extends Seeder
     {
         DB::table('attendance_dubes_account')->insert([
             'nama' => 'Administrator',
-            'email' => 'admin@sekolah.com',
-            'password' => Hash::make('password'),
+            'email' => 'fahri1@gmail.com',
+            'password' => Hash::make('1234567891'),
             'role' => 'admin',
             'created_at' => now(),
         ]);
